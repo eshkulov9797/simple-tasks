@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task List</title>
+</head>
+<body>
+
+{% for list in lists %}
+<p>
+    {{ list.title }}
+    {{ list.is_done }}
+</p>
+{% endfor %}
+<br>
+<a href="{% url 'tasks:create-task' %}">Create Task</a>
+</body>
+</html>

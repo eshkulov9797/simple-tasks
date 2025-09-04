@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Task</title>
+</head>
+<body>
+
+<form action="{% url 'tasks:create-task' %}" method="post">{% csrf_token %}
+{{ form.as_p }}
+    <button type="submit">Save</button>
+</form>
+<br>
+<a href="{% url 'tasks:list-task' %}">List</a>
+</body>
+</html>
